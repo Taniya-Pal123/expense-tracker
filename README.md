@@ -1,16 +1,110 @@
-# React + Vite
+# 💰 Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Expense Tracker built with **React** and **Tailwind CSS**. It allows users to add, view, delete, and calculate their daily expenses.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- ➕ Add a new expense
+- 📋 Display all expenses
+- 🗑️ Delete an expense
+- 💵 Automatically calculate total expenses
+- 📅 Default current date selection
+- 📱 Responsive and clean UI
+- ✅ Form validation
+- 🚫 Prevents negative expense amounts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Tailwind CSS
+- JavaScript (ES6+)
+- Lucide React Icons
+
+---
+
+## 📂 Project Structure
+
+```
+src
+│── components
+│   ├── ExpenseForm.jsx
+│   ├── ExpenseList.jsx
+│   ├── TotalExpense.jsx
+│
+│── App.jsx
+│── main.jsx
+```
+
+---
+
+## 📸 Features Preview
+
+- Add Expense Form
+- Expense History
+- Delete Expense
+- Total Expense Calculation
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone <your-repository-url>
+```
+
+Navigate to the project folder:
+
+```bash
+cd expense-tracker
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 📖 Concepts Practiced
+
+- React Functional Components
+- useState Hook
+- Props
+- Controlled Components
+- Lifting State Up
+- Array `map()`
+- Array `filter()`
+- Array `reduce()`
+- Conditional Rendering
+- Event Handling
+- Form Handling
+
+---
+
+## 📌 Screenshots
+<img width="296" height="431" alt="Screenshot 2026-07-30 164555" src="https://github.com/user-attachments/assets/a3a72e79-9277-4a60-8778-a76bf62209f7" />
+
+<img width="369" height="388" alt="Screenshot 2026-07-30 164635" src="https://github.com/user-attachments/assets/3ba95cbc-7070-4c4d-96eb-517ad11b66cc" />
+
+
+
+---
+
+## 👨‍💻 Author
+
+**Taniya Pal**
+
+GitHub: https://github.com/Taniya-Pal123
