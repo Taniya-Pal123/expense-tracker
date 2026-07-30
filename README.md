@@ -99,12 +99,11 @@ npm run dev
 
 <img width="369" height="388" alt="Screenshot 2026-07-30 164635" src="https://github.com/user-attachments/assets/3ba95cbc-7070-4c4d-96eb-517ad11b66cc" />
 
-
-
 ---
+
+GitHub: https://github.com/Taniya-Pal123
+Live: https://expense-tracker-one-beta-m3s6cmmvp8.vercel.app/
 
 ## 👨‍💻 Author
 
 **Taniya Pal**
-
-GitHub: https://github.com/Taniya-Pal123
